@@ -1,16 +1,16 @@
 {
   "coverageStatus": "complete",
   "freshnessPolicyVersion": "rail-freshness-v1",
-  "generatedAt": "2026-12-01T22:39:00.912615Z",
+  "generatedAt": "2026-12-03T03:50:14.280986Z",
   "kpiDefinitionVersion": "rail-regional-kpi-v1",
-  "latestCompletePartition": "2026-12-01",
-  "publicationId": "2026-12-01-764bacf926d8",
+  "latestCompletePartition": "2026-12-02",
+  "publicationId": "2026-12-02-a3be3d3377db",
   "sampleSupportPolicyVersion": "rail-sample-support-v1",
   "schemaVersion": "rail-publication-manifest-v1",
-  "snapshotPath": "snapshots/2026-12-01-764bacf926d8.json",
+  "snapshotPath": "snapshots/2026-12-02-a3be3d3377db.json",
   "snapshotSchemaVersion": "rail-regional-snapshot-v2",
-  "snapshotSha256": "764bacf926d8ca6eb2804623337c724831c3efe374bf30bd551c50183e61cc48",
+  "snapshotSha256": "a3be3d3377db8b1f3bfa5ab357990b4947ec028e09a7ecc8d45a7c8ae6cca675",
   "source": "Fintraffic / Digitraffic",
-  "windowEnd": "2026-12-01T23:59:59.999Z",
-  "windowStart": "2026-11-25T00:00:00.000Z"
+  "windowEnd": "2026-12-02T23:59:59.999Z",
+  "windowStart": "2026-11-26T00:00:00.000Z"
 }
